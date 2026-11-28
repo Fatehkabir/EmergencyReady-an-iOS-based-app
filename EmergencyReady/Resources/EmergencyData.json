@@ -1,0 +1,271 @@
+{
+  "categories": [
+    {
+      "id": "flood",
+      "title": "Flood",
+      "description": "Stay safe before, during and after flash floods and river flooding.",
+      "iconName": "drop.fill",
+      "imageName": "category-flood",
+      "colorHex": "#1E6FD9"
+    },
+    {
+      "id": "cyclone",
+      "title": "Cyclone & Storm",
+      "description": "Evacuation steps, cyclone shelters, and high wind safety procedures.",
+      "iconName": "tornado",
+      "imageName": "category-cyclone",
+      "colorHex": "#0284C7"
+    },
+    {
+      "id": "fire",
+      "title": "Fire Emergency",
+      "description": "Escape plans, smoke evacuation, and electrical fire safety.",
+      "iconName": "flame.fill",
+      "imageName": "category-fire",
+      "colorHex": "#E8501F"
+    },
+    {
+      "id": "earthquake",
+      "title": "Earthquake",
+      "description": "Drop, Cover and Hold On during tremors and aftershock precautions.",
+      "iconName": "waveform.path.ecg",
+      "imageName": "category-earthquake",
+      "colorHex": "#8B5E34"
+    },
+    {
+      "id": "lightning",
+      "title": "Lightning & Thunderstorm",
+      "description": "Safe shelter, open field hazard avoidance, and strike emergency steps.",
+      "iconName": "bolt.fill",
+      "imageName": "category-lightning",
+      "colorHex": "#EAB308"
+    },
+    {
+      "id": "road",
+      "title": "Road Accident",
+      "description": "Crash scene protection, warning signals, and emergency assistance.",
+      "iconName": "car.fill",
+      "imageName": "category-road",
+      "colorHex": "#475569"
+    },
+    {
+      "id": "firstaid",
+      "title": "First Aid",
+      "description": "Bleeding control, burn treatment, CPR basics, and fracture care.",
+      "iconName": "cross.case.fill",
+      "imageName": "category-firstaid",
+      "colorHex": "#2E9E5B"
+    }
+  ],
+
+  "guides": [
+    {
+      "id": "flood-safety",
+      "categoryId": "flood",
+      "title": "Flood Preparedness & Survival",
+      "description": "Critical actions before flood waters rise and while escaping inundated areas.",
+      "iconName": "drop.fill",
+      "imageName": "category-flood",
+      "steps": [
+        "Monitor local broadcasts or dial 1090 for flood advisory and warnings.",
+        "Store drinking water in sealed containers and move dry food, medicines, and documents to higher ground.",
+        "Turn off electricity main switches and gas supplies before water enters your house.",
+        "If instructed to evacuate, do so immediately using identified safe elevated routes.",
+        "Never walk, swim, or drive through flowing water — 6 inches of fast water can knock you down."
+      ],
+      "thingsToDo": [
+        "Move livestock, valuables, and family members to elevated ground or flood shelters.",
+        "Drink only boiled, purified, or chlorine-treated water.",
+        "Keep a long wooden pole to test ground firmness when walking through shallow water."
+      ],
+      "thingsToAvoid": [
+        "Do not allow children to play in or near floodwaters.",
+        "Do not drive or walk through flooded bridges or submerged culverts.",
+        "Do not touch electrical switches or appliances while standing in wet areas."
+      ],
+      "keywords": ["flood", "water", "river", "inundation", "drown", "monsoon", "evacuation"],
+      "sourceName": "Disaster Management Bureau & Ready.gov",
+      "sourceURL": "https://www.ready.gov/floods"
+    },
+    {
+      "id": "cyclone-safety",
+      "categoryId": "cyclone",
+      "title": "Cyclone & Coastal Storm Shelter",
+      "description": "Actions during cyclone alert signals and seeking designated shelter.",
+      "iconName": "tornado",
+      "imageName": "category-cyclone",
+      "steps": [
+        "Listen to regular radio / TV alerts and understand maritime cyclone warning signals.",
+        "Secure loose roof sheets, cut weak tree branches close to dwelling structures.",
+        "Pack an emergency bag with dry food, water, flashlight, battery radio, and first aid.",
+        "Evacuate to the nearest designated cyclone shelter before gale force winds arrive.",
+        "Remain inside the shelter until authorities officially declare the storm has fully passed."
+      ],
+      "thingsToDo": [
+        "Head to the nearest concrete cyclone shelter well before wind intensifies.",
+        "Help elderly individuals, pregnant women, and children reach safe shelters early.",
+        "Unplug all electrical equipment and turn off gas cylinders."
+      ],
+      "thingsToAvoid": [
+        "Do not venture outdoors when the eye of the storm arrives — winds will suddenly reverse violently.",
+        "Do not spread rumors or disregard evacuation orders.",
+        "Do not seek shelter under unanchored tin roofs or near power poles."
+      ],
+      "keywords": ["cyclone", "storm", "hurricane", "tornado", "wind", "coastal", "surge", "shelter"],
+      "sourceName": "Cyclone Preparedness Programme (CPP)",
+      "sourceURL": "https://www.ready.gov/hurricanes"
+    },
+    {
+      "id": "fire-home-escape",
+      "categoryId": "fire",
+      "title": "If a Fire Starts at Home",
+      "description": "How to get out quickly and safely when there is a fire in your home.",
+      "iconName": "figure.run",
+      "imageName": "category-fire",
+      "steps": [
+        "Alert everyone in the home and get out immediately. Do not stop to collect belongings.",
+        "Stay low and crawl under smoke toward the exit.",
+        "Feel doors with the back of your hand before opening. If hot, use an alternate escape route.",
+        "Close doors behind you to slow down the fire and smoke spread.",
+        "Go outside to an agreed assembly point and call emergency services (999 or 16163) immediately."
+      ],
+      "thingsToDo": [
+        "Get out first, then call for help.",
+        "Crawl low under smoke.",
+        "If clothes catch fire: Stop, Drop and Roll to extinguish flames."
+      ],
+      "thingsToAvoid": [
+        "Do not go back inside for any reason.",
+        "Do not open a hot door.",
+        "Do not use elevators during a fire."
+      ],
+      "keywords": ["fire", "smoke", "burning", "escape", "evacuate", "flames"],
+      "sourceName": "Fire Service and Civil Defence",
+      "sourceURL": "https://www.ready.gov/home-fires"
+    },
+    {
+      "id": "earthquake-drop-cover",
+      "categoryId": "earthquake",
+      "title": "Drop, Cover, and Hold On",
+      "description": "What to do during tremors and when the shaking stops.",
+      "iconName": "waveform.path.ecg",
+      "imageName": "category-earthquake",
+      "steps": [
+        "DROP down onto your hands and knees immediately.",
+        "COVER your head and neck under a sturdy table or desk.",
+        "HOLD ON to your shelter until shaking stops. Be prepared for it to move.",
+        "If no shelter is nearby, drop next to an interior wall and protect your head with your arms.",
+        "When shaking stops, check for gas leaks, fires, and structural damage before exiting cautiously."
+      ],
+      "thingsToDo": [
+        "Stay where you are until shaking stops completely.",
+        "Take stairs, never elevators, when exiting damaged structures.",
+        "Expect aftershocks and be ready to Drop, Cover, and Hold On again."
+      ],
+      "thingsToAvoid": [
+        "Do not run outside during shaking — falling masonry and glass cause the most injuries.",
+        "Do not stand in doorways (modern doorways are not stronger than walls).",
+        "Do not use matches or lighters until you are sure gas lines are intact."
+      ],
+      "keywords": ["earthquake", "quake", "tremor", "shake", "drop", "cover", "hold on"],
+      "sourceName": "Earthquake Country Alliance & Ready.gov",
+      "sourceURL": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "id": "lightning-safety",
+      "categoryId": "lightning",
+      "title": "Lightning & Thunderstorm Safety",
+      "description": "Surviving severe lightning strikes in open areas and indoors.",
+      "iconName": "bolt.fill",
+      "imageName": "category-lightning",
+      "steps": [
+        "When thunder roars, go indoors. Seek shelter inside a substantial building or hard-topped vehicle.",
+        "If caught in an open field, crouch down in a ball-like position with your hands over your ears and feet close together.",
+        "Stay away from tall isolated trees, wire fences, power lines, and open water bodies.",
+        "Avoid using corded electrical appliances or taking showers during a heavy thunderstorm.",
+        "Wait at least 30 minutes after hearing the last thunderclap before leaving your shelter."
+      ],
+      "thingsToDo": [
+        "Get off open fields, rooftops, and ponds as soon as dark storm clouds gather.",
+        "Crouch low on the balls of your feet to minimize ground contact if stranded in the open.",
+        "Immediately provide CPR if someone is struck — lightning victims carry no electrical charge."
+      ],
+      "thingsToAvoid": [
+        "Do not shelter under solitary tall trees.",
+        "Do not hold metal farm tools, umbrellas with metal tips, or touch wire fences.",
+        "Do not lie flat on the ground (ground current travels easily across a prone body)."
+      ],
+      "keywords": ["lightning", "thunder", "storm", "thunderstorm", "strike", "open field", "shelter"],
+      "sourceName": "National Disaster Management Advisory",
+      "sourceURL": "https://www.ready.gov/thunderstorms-lightning"
+    },
+    {
+      "id": "road-safety",
+      "categoryId": "road",
+      "title": "Road Accident Scene Safety",
+      "description": "Protecting victims and avoiding secondary collisions at a crash scene.",
+      "iconName": "car.fill",
+      "imageName": "category-road",
+      "steps": [
+        "Stop safely, switch on hazard lights, and place reflective warning markers 50m behind the scene.",
+        "Turn off the ignition of involved vehicles to minimize fuel fire danger.",
+        "Call 999 immediately with your location, number of injured persons, and severity.",
+        "Do not move unconscious or trapped victims unless there is immediate threat of fire or explosion.",
+        "Administer basic bleeding control with firm, clean pressure while waiting for rescue teams."
+      ],
+      "thingsToDo": [
+        "Keep yourself and other helpers visible and away from moving oncoming traffic.",
+        "Support the injured person's head and neck to prevent spinal injury.",
+        "Reassure conscious casualties and keep them calm and warm."
+      ],
+      "thingsToAvoid": [
+        "Do not remove a motorcycle rider's helmet unless their airway is blocked.",
+        "Do not give food or drink to injured persons who may need surgery.",
+        "Do not smoke or use open flames near crash vehicles."
+      ],
+      "keywords": ["road", "crash", "car", "accident", "highway", "collision", "vehicle"],
+      "sourceName": "Red Cross & Trauma Management",
+      "sourceURL": "https://www.ready.gov"
+    },
+    {
+      "id": "firstaid-severe-bleeding",
+      "categoryId": "firstaid",
+      "title": "Severe Bleeding & Shock",
+      "description": "Immediate direct pressure technique to control heavy blood loss.",
+      "iconName": "cross.case.fill",
+      "imageName": "category-firstaid",
+      "steps": [
+        "Apply firm, continuous direct pressure to the wound with a clean cloth or sterile dressing.",
+        "Maintain heavy pressure for at least 5 to 10 minutes without lifting the pad to peek.",
+        "If blood soaks through, add another pad on top — do not remove the original dressing.",
+        "Lay the person flat and keep them warm with a blanket to prevent circulatory shock.",
+        "Call 999 or transport to the nearest medical emergency department immediately."
+      ],
+      "thingsToDo": [
+        "Press hard and continuously directly on the wound site.",
+        "Wear disposable gloves or use a plastic barrier if available.",
+        "Keep the casualty resting quietly to maintain steady blood pressure."
+      ],
+      "thingsToAvoid": [
+        "Do not remove objects deeply embedded in a wound — bandage around them.",
+        "Do not clean a severe, spurting wound yourself — control bleeding first.",
+        "Do not apply a makeshift tourniquet unless you have formal training."
+      ],
+      "keywords": ["bleeding", "blood", "wound", "first aid", "shock", "cut", "artery"],
+      "sourceName": "International Federation of Red Cross and Red Crescent",
+      "sourceURL": "https://www.ready.gov"
+    }
+  ],
+
+  "tips": [
+    { "id": "tip-flood-1", "categoryId": "flood", "text": "Turn Around, Don't Drown! Never walk, swim or drive through moving flood waters.", "iconName": "drop.fill" },
+    { "id": "tip-flood-2", "categoryId": "flood", "text": "Keep copies of national ID and deeds in waterproof zip bags stored in an accessible high place.", "iconName": "doc.fill" },
+    { "id": "tip-cyclone-1", "categoryId": "cyclone", "text": "When cyclone warning signal 8 or higher is raised, move promptly to your assigned shelter.", "iconName": "tornado" },
+    { "id": "tip-cyclone-2", "categoryId": "cyclone", "text": "Keep an emergency bag ready with dry biscuits, flashlight, battery radio, and matches.", "iconName": "bag.fill" },
+    { "id": "tip-fire-1", "categoryId": "fire", "text": "If caught in smoke, crawl on your hands and knees where cleaner cooler air is close to the floor.", "iconName": "flame.fill" },
+    { "id": "tip-quake-1", "categoryId": "earthquake", "text": "When ground shakes: Drop, Cover, and Hold On. Avoid running out into falling glass or bricks.", "iconName": "waveform.path.ecg" },
+    { "id": "tip-lightning-1", "categoryId": "lightning", "text": "When thunder roars, go indoors. Stay away from isolated tall trees and open water bodies.", "iconName": "bolt.fill" },
+    { "id": "tip-road-1", "categoryId": "road", "text": "At a crash scene, make the area safe first with hazard lights before approaching casualties.", "iconName": "car.fill" },
+    { "id": "tip-aid-1", "categoryId": "firstaid", "text": "For severe bleeding, continuous direct pressure with a clean cloth is the primary life-saver.", "iconName": "cross.case.fill" }
+  ]
+}
