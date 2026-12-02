@@ -6,304 +6,273 @@
 	objectVersion = 56;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		AA0001000000000000000001 /* EmergencyReadyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000001 /* EmergencyReadyApp.swift */; };
-		AA0001000000000000000002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000002 /* Theme.swift */; };
-		AA0001000000000000000050 /* DisasterAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000050 /* DisasterAlert.swift */; };
-		AA0001000000000000000003 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000003 /* ChecklistItem.swift */; };
-		AA0001000000000000000004 /* EmergencyCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000004 /* EmergencyCategory.swift */; };
-		AA0001000000000000000005 /* EmergencyContact.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000005 /* EmergencyContact.swift */; };
-		AA0001000000000000000006 /* EmergencyData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000006 /* EmergencyData.swift */; };
-		AA0001000000000000000007 /* EmergencyGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000007 /* EmergencyGuide.swift */; };
-		AA0001000000000000000008 /* SafetyTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000008 /* SafetyTip.swift */; };
-		AA0001000000000000000009 /* EmergencyDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000009 /* EmergencyDataService.swift */; };
-		AA0001000000000000000010 /* FirebaseAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000010 /* FirebaseAuthService.swift */; };
-		AA0001000000000000000011 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000011 /* FirestoreService.swift */; };
-		AA0001000000000000000012 /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000012 /* Validation.swift */; };
-		AA0001000000000000000013 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000013 /* MainTabView.swift */; };
-		AA0001000000000000000014 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000014 /* RootView.swift */; };
-		AA0001000000000000000015 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000015 /* SplashView.swift */; };
-		AA0001000000000000000060 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000060 /* ProfileView.swift */; };
-		AA0001000000000000000016 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000016 /* LoginView.swift */; };
-		AA0001000000000000000017 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000017 /* RegisterView.swift */; };
-		AA0001000000000000000018 /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000018 /* ChecklistView.swift */; };
-		AA0001000000000000000019 /* CategoryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000019 /* CategoryCard.swift */; };
-		AA0001000000000000000020 /* SOSButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000020 /* SOSButton.swift */; };
-		AA0001000000000000000021 /* FormFields.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000021 /* FormFields.swift */; };
-		AA0001000000000000000022 /* GuideCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000022 /* GuideCard.swift */; };
-		AA0001000000000000000023 /* IconBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000023 /* IconBadge.swift */; };
-		AA0001000000000000000024 /* StateViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000024 /* StateViews.swift */; };
-		AA0001000000000000000025 /* TipCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000025 /* TipCard.swift */; };
-		AA0001000000000000000026 /* ContactFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000026 /* ContactFormView.swift */; };
-		AA0001000000000000000027 /* ContactListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000027 /* ContactListView.swift */; };
-		AA0001000000000000000028 /* CategoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000028 /* CategoryView.swift */; };
-		AA0001000000000000000029 /* GuideDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000029 /* GuideDetailView.swift */; };
-		AA0001000000000000000030 /* GuideListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000030 /* GuideListView.swift */; };
-		AA0001000000000000000031 /* RegionalAlertBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000031 /* RegionalAlertBanner.swift */; };
-		AA0001000000000000000032 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000032 /* HomeView.swift */; };
-		AA0001000000000000000033 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000033 /* SearchView.swift */; };
-		AA0001000000000000000034 /* SafetyTipsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000034 /* SafetyTipsView.swift */; };
-		AA0001000000000000000040 /* ChecklistService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000040 /* ChecklistService.swift */; };
-		AA0001000000000000000041 /* DisasterAlertService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000041 /* DisasterAlertService.swift */; };
-		AA0001000000000000000042 /* AdminDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000042 /* AdminDashboardView.swift */; };
-		AA0001000000000000000070 /* MeshSOSBeacon.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000070 /* MeshSOSBeacon.swift */; };
-		AA0001000000000000000071 /* MeshSOSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000071 /* MeshSOSService.swift */; };
-		AA0001000000000000000072 /* MeshSOSView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000072 /* MeshSOSView.swift */; };
-		AA0001000000000000000035 /* EmergencyData.json in Resources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000035 /* EmergencyData.json */; };
-		AA0001000000000000000036 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000036 /* Assets.xcassets */; };
-		AA0001000000000000000037 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB0001000000000000000037 /* GoogleService-Info.plist */; };
-		AA0001000000000000000038 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = CC0001000000000000000001 /* FirebaseAuth */; };
-		AA0001000000000000000039 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = CC0001000000000000000002 /* FirebaseFirestore */; };
-/* End PBXBuildFile section */
 
-/* Begin PBXFileReference section */
-		BB0001000000000000000001 /* EmergencyReadyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyReadyApp.swift; sourceTree = "<group>"; };
-		BB0001000000000000000002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
-		BB0001000000000000000050 /* DisasterAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisasterAlert.swift; sourceTree = "<group>"; };
-		BB0001000000000000000003 /* ChecklistItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistItem.swift; sourceTree = "<group>"; };
-		BB0001000000000000000004 /* EmergencyCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyCategory.swift; sourceTree = "<group>"; };
-		BB0001000000000000000005 /* EmergencyContact.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyContact.swift; sourceTree = "<group>"; };
-		BB0001000000000000000006 /* EmergencyData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyData.swift; sourceTree = "<group>"; };
-		BB0001000000000000000007 /* EmergencyGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyGuide.swift; sourceTree = "<group>"; };
-		BB0001000000000000000008 /* SafetyTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyTip.swift; sourceTree = "<group>"; };
-		BB0001000000000000000009 /* EmergencyDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyDataService.swift; sourceTree = "<group>"; };
-		BB0001000000000000000010 /* FirebaseAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseAuthService.swift; sourceTree = "<group>"; };
-		BB0001000000000000000011 /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreService.swift; sourceTree = "<group>"; };
-		BB0001000000000000000012 /* Validation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validation.swift; sourceTree = "<group>"; };
-		BB0001000000000000000013 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000014 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000015 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000060 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000016 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000017 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000018 /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000019 /* CategoryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryCard.swift; sourceTree = "<group>"; };
-		BB0001000000000000000020 /* SOSButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOSButton.swift; sourceTree = "<group>"; };
-		BB0001000000000000000021 /* FormFields.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormFields.swift; sourceTree = "<group>"; };
-		BB0001000000000000000022 /* GuideCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideCard.swift; sourceTree = "<group>"; };
-		BB0001000000000000000023 /* IconBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconBadge.swift; sourceTree = "<group>"; };
-		BB0001000000000000000024 /* StateViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateViews.swift; sourceTree = "<group>"; };
-		BB0001000000000000000025 /* TipCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCard.swift; sourceTree = "<group>"; };
-		BB0001000000000000000026 /* ContactFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactFormView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000027 /* ContactListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactListView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000028 /* CategoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000029 /* GuideDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideDetailView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000030 /* GuideListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideListView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000031 /* RegionalAlertBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionalAlertBanner.swift; sourceTree = "<group>"; };
-		BB0001000000000000000032 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000033 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000034 /* SafetyTipsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyTipsView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000035 /* EmergencyData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = EmergencyData.json; sourceTree = "<group>"; };
-		BB0001000000000000000036 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		BB0001000000000000000037 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		BB0001000000000000000038 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		BB0001000000000000000039 /* EmergencyReady.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = EmergencyReady.entitlements; sourceTree = "<group>"; };
-		BB0001000000000000000040 /* ChecklistService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistService.swift; sourceTree = "<group>"; };
-		BB0001000000000000000041 /* DisasterAlertService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisasterAlertService.swift; sourceTree = "<group>"; };
-		BB0001000000000000000042 /* AdminDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardView.swift; sourceTree = "<group>"; };
-		BB0001000000000000000070 /* MeshSOSBeacon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshSOSBeacon.swift; sourceTree = "<group>"; };
-		BB0001000000000000000071 /* MeshSOSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshSOSService.swift; sourceTree = "<group>"; };
-		BB0001000000000000000072 /* MeshSOSView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshSOSView.swift; sourceTree = "<group>"; };
-		DD0001000000000000000001 /* EmergencyReady.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EmergencyReady.app; sourceTree = BUILT_PRODUCTS_DIR; };
-/* End PBXFileReference section */
+		AA0001000000000000000001  = {isa = PBXBuildFile; fileRef = BB0001000000000000000001 ; };
+		AA0001000000000000000002  = {isa = PBXBuildFile; fileRef = BB0001000000000000000002 ; };
+		AA0001000000000000000050  = {isa = PBXBuildFile; fileRef = BB0001000000000000000050 ; };
+		AA0001000000000000000003  = {isa = PBXBuildFile; fileRef = BB0001000000000000000003 ; };
+		AA0001000000000000000004  = {isa = PBXBuildFile; fileRef = BB0001000000000000000004 ; };
+		AA0001000000000000000006  = {isa = PBXBuildFile; fileRef = BB0001000000000000000006 ; };
+		AA0001000000000000000007  = {isa = PBXBuildFile; fileRef = BB0001000000000000000007 ; };
+		AA0001000000000000000008  = {isa = PBXBuildFile; fileRef = BB0001000000000000000008 ; };
+		AA0001000000000000000009  = {isa = PBXBuildFile; fileRef = BB0001000000000000000009 ; };
+		AA0001000000000000000010  = {isa = PBXBuildFile; fileRef = BB0001000000000000000010 ; };
+		AA0001000000000000000012  = {isa = PBXBuildFile; fileRef = BB0001000000000000000012 ; };
+		AA0001000000000000000013  = {isa = PBXBuildFile; fileRef = BB0001000000000000000013 ; };
+		AA0001000000000000000014  = {isa = PBXBuildFile; fileRef = BB0001000000000000000014 ; };
+		AA0001000000000000000015  = {isa = PBXBuildFile; fileRef = BB0001000000000000000015 ; };
+		AA0001000000000000000060  = {isa = PBXBuildFile; fileRef = BB0001000000000000000060 ; };
+		AA0001000000000000000016  = {isa = PBXBuildFile; fileRef = BB0001000000000000000016 ; };
+		AA0001000000000000000017  = {isa = PBXBuildFile; fileRef = BB0001000000000000000017 ; };
+		AA0001000000000000000018  = {isa = PBXBuildFile; fileRef = BB0001000000000000000018 ; };
+		AA0001000000000000000019  = {isa = PBXBuildFile; fileRef = BB0001000000000000000019 ; };
+		AA0001000000000000000020  = {isa = PBXBuildFile; fileRef = BB0001000000000000000020 ; };
+		AA0001000000000000000021  = {isa = PBXBuildFile; fileRef = BB0001000000000000000021 ; };
+		AA0001000000000000000022  = {isa = PBXBuildFile; fileRef = BB0001000000000000000022 ; };
+		AA0001000000000000000023  = {isa = PBXBuildFile; fileRef = BB0001000000000000000023 ; };
+		AA0001000000000000000024  = {isa = PBXBuildFile; fileRef = BB0001000000000000000024 ; };
+		AA0001000000000000000025  = {isa = PBXBuildFile; fileRef = BB0001000000000000000025 ; };
+		AA0001000000000000000028  = {isa = PBXBuildFile; fileRef = BB0001000000000000000028 ; };
+		AA0001000000000000000029  = {isa = PBXBuildFile; fileRef = BB0001000000000000000029 ; };
+		AA0001000000000000000030  = {isa = PBXBuildFile; fileRef = BB0001000000000000000030 ; };
+		AA0001000000000000000031  = {isa = PBXBuildFile; fileRef = BB0001000000000000000031 ; };
+		AA0001000000000000000032  = {isa = PBXBuildFile; fileRef = BB0001000000000000000032 ; };
+		AA0001000000000000000034  = {isa = PBXBuildFile; fileRef = BB0001000000000000000034 ; };
+		AA0001000000000000000040  = {isa = PBXBuildFile; fileRef = BB0001000000000000000040 ; };
+		AA0001000000000000000041  = {isa = PBXBuildFile; fileRef = BB0001000000000000000041 ; };
+		AA0001000000000000000042  = {isa = PBXBuildFile; fileRef = BB0001000000000000000042 ; };
+		AA0001000000000000000070  = {isa = PBXBuildFile; fileRef = BB0001000000000000000070 ; };
+		AA0001000000000000000071  = {isa = PBXBuildFile; fileRef = BB0001000000000000000071 ; };
+		AA0001000000000000000072  = {isa = PBXBuildFile; fileRef = BB0001000000000000000072 ; };
+		AA0001000000000000000035  = {isa = PBXBuildFile; fileRef = BB0001000000000000000035 ; };
+		AA0001000000000000000036  = {isa = PBXBuildFile; fileRef = BB0001000000000000000036 ; };
+		AA0001000000000000000037  = {isa = PBXBuildFile; fileRef = BB0001000000000000000037 ; };
+		AA0001000000000000000038  = {isa = PBXBuildFile; productRef = CC0001000000000000000001 ; };
+		AA0001000000000000000039  = {isa = PBXBuildFile; productRef = CC0001000000000000000002 ; };
 
-/* Begin PBXFrameworksBuildPhase section */
-		EE0001000000000000000001 /* Frameworks */ = {
+
+
+		BB0001000000000000000001  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyReadyApp.swift; sourceTree = "<group>"; };
+		BB0001000000000000000002  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		BB0001000000000000000050  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisasterAlert.swift; sourceTree = "<group>"; };
+		BB0001000000000000000003  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistItem.swift; sourceTree = "<group>"; };
+		BB0001000000000000000004  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyCategory.swift; sourceTree = "<group>"; };
+		BB0001000000000000000006  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyData.swift; sourceTree = "<group>"; };
+		BB0001000000000000000007  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyGuide.swift; sourceTree = "<group>"; };
+		BB0001000000000000000008  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyTip.swift; sourceTree = "<group>"; };
+		BB0001000000000000000009  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyDataService.swift; sourceTree = "<group>"; };
+		BB0001000000000000000010  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseAuthService.swift; sourceTree = "<group>"; };
+		BB0001000000000000000012  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validation.swift; sourceTree = "<group>"; };
+		BB0001000000000000000013  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000014  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000015  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000060  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000016  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000017  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000018  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000019  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryCard.swift; sourceTree = "<group>"; };
+		BB0001000000000000000020  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOSButton.swift; sourceTree = "<group>"; };
+		BB0001000000000000000021  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormFields.swift; sourceTree = "<group>"; };
+		BB0001000000000000000022  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideCard.swift; sourceTree = "<group>"; };
+		BB0001000000000000000023  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconBadge.swift; sourceTree = "<group>"; };
+		BB0001000000000000000024  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateViews.swift; sourceTree = "<group>"; };
+		BB0001000000000000000025  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCard.swift; sourceTree = "<group>"; };
+		BB0001000000000000000028  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000029  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideDetailView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000030  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideListView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000031  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionalAlertBanner.swift; sourceTree = "<group>"; };
+		BB0001000000000000000032  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000034  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyTipsView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000035  = {isa = PBXFileReference; lastKnownFileType = text.json; path = EmergencyData.json; sourceTree = "<group>"; };
+		BB0001000000000000000036  = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0001000000000000000037  = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		BB0001000000000000000038  = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0001000000000000000039  = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = EmergencyReady.entitlements; sourceTree = "<group>"; };
+		BB0001000000000000000040  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistService.swift; sourceTree = "<group>"; };
+		BB0001000000000000000041  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisasterAlertService.swift; sourceTree = "<group>"; };
+		BB0001000000000000000042  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardView.swift; sourceTree = "<group>"; };
+		BB0001000000000000000070  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshSOSBeacon.swift; sourceTree = "<group>"; };
+		BB0001000000000000000071  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshSOSService.swift; sourceTree = "<group>"; };
+		BB0001000000000000000072  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshSOSView.swift; sourceTree = "<group>"; };
+		DD0001000000000000000001  = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EmergencyReady.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+
+
+		EE0001000000000000000001  = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA0001000000000000000038 /* FirebaseAuth in Frameworks */,
-				AA0001000000000000000039 /* FirebaseFirestore in Frameworks */,
+				AA0001000000000000000038 ,
+				AA0001000000000000000039 ,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-/* End PBXFrameworksBuildPhase section */
 
-/* Begin PBXGroup section */
-		FF0001000000000000000001 /* EmergencyReady */ = {
+
+
+		FF0001000000000000000001  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000001 /* EmergencyReadyApp.swift */,
-				BB0001000000000000000002 /* Theme.swift */,
-				BB0001000000000000000038 /* Info.plist */,
-				BB0001000000000000000039 /* EmergencyReady.entitlements */,
-				BB0001000000000000000037 /* GoogleService-Info.plist */,
-				FF0001000000000000000002 /* Models */,
-				FF0001000000000000000003 /* Services */,
-				FF0001000000000000000004 /* Views */,
-				FF0001000000000000000005 /* Resources */,
-				BB0001000000000000000036 /* Assets.xcassets */,
+				BB0001000000000000000001 ,
+				BB0001000000000000000002 ,
+				BB0001000000000000000038 ,
+				BB0001000000000000000039 ,
+				BB0001000000000000000037 ,
+				FF0001000000000000000002 ,
+				FF0001000000000000000003 ,
+				FF0001000000000000000004 ,
+				FF0001000000000000000005 ,
+				BB0001000000000000000036 ,
 			);
 			path = EmergencyReady;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000002 /* Models */ = {
+		FF0001000000000000000002  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000050 /* DisasterAlert.swift */,
-				BB0001000000000000000070 /* MeshSOSBeacon.swift */,
-				BB0001000000000000000003 /* ChecklistItem.swift */,
-				BB0001000000000000000004 /* EmergencyCategory.swift */,
-				BB0001000000000000000005 /* EmergencyContact.swift */,
-				BB0001000000000000000006 /* EmergencyData.swift */,
-				BB0001000000000000000007 /* EmergencyGuide.swift */,
-				BB0001000000000000000008 /* SafetyTip.swift */,
+				BB0001000000000000000050 ,
+				BB0001000000000000000070 ,
+				BB0001000000000000000003 ,
+				BB0001000000000000000004 ,
+				BB0001000000000000000006 ,
+				BB0001000000000000000007 ,
+				BB0001000000000000000008 ,
 			);
 			path = Models;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000003 /* Services */ = {
+		FF0001000000000000000003  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000009 /* EmergencyDataService.swift */,
-				BB0001000000000000000010 /* FirebaseAuthService.swift */,
-				BB0001000000000000000011 /* FirestoreService.swift */,
-				BB0001000000000000000012 /* Validation.swift */,
-				BB0001000000000000000040 /* ChecklistService.swift */,
-				BB0001000000000000000041 /* DisasterAlertService.swift */,
-				BB0001000000000000000071 /* MeshSOSService.swift */,
+				BB0001000000000000000009 ,
+				BB0001000000000000000010 ,
+				BB0001000000000000000012 ,
+				BB0001000000000000000040 ,
+				BB0001000000000000000041 ,
+				BB0001000000000000000071 ,
 			);
 			path = Services;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000004 /* Views */ = {
+		FF0001000000000000000004  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000013 /* MainTabView.swift */,
-				BB0001000000000000000014 /* RootView.swift */,
-				BB0001000000000000000015 /* SplashView.swift */,
-				FF0001000000000000000006 /* Authentication */,
-				FF0001000000000000000007 /* Checklist */,
-				FF0001000000000000000008 /* Components */,
-				FF0001000000000000000009 /* Contacts */,
-				FF0001000000000000000010 /* Emergency */,
-				FF0001000000000000000011 /* Favorites */,
-				FF0001000000000000000012 /* Home */,
-				FF0001000000000000000013 /* Search */,
-				FF0001000000000000000014 /* Tips */,
+				BB0001000000000000000013 ,
+				BB0001000000000000000014 ,
+				BB0001000000000000000015 ,
+				FF0001000000000000000006 ,
+				FF0001000000000000000007 ,
+				FF0001000000000000000008 ,
+				FF0001000000000000000010 ,
+				FF0001000000000000000011 ,
+				FF0001000000000000000012 ,
+				FF0001000000000000000014 ,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000005 /* Resources */ = {
+		FF0001000000000000000005  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000035 /* EmergencyData.json */,
+				BB0001000000000000000035 ,
 			);
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000006 /* Authentication */ = {
+		FF0001000000000000000006  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000060 /* ProfileView.swift */,
-				BB0001000000000000000016 /* LoginView.swift */,
-				BB0001000000000000000017 /* RegisterView.swift */,
+				BB0001000000000000000060 ,
+				BB0001000000000000000016 ,
+				BB0001000000000000000017 ,
 			);
 			path = Authentication;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000007 /* Checklist */ = {
+		FF0001000000000000000007  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000018 /* ChecklistView.swift */,
+				BB0001000000000000000018 ,
 			);
 			path = Checklist;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000008 /* Components */ = {
+		FF0001000000000000000008  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000019 /* CategoryCard.swift */,
-				BB0001000000000000000020 /* SOSButton.swift */,
-				BB0001000000000000000021 /* FormFields.swift */,
-				BB0001000000000000000022 /* GuideCard.swift */,
-				BB0001000000000000000023 /* IconBadge.swift */,
-				BB0001000000000000000024 /* StateViews.swift */,
-				BB0001000000000000000025 /* TipCard.swift */,
-				BB0001000000000000000042 /* AdminDashboardView.swift */,
-				BB0001000000000000000072 /* MeshSOSView.swift */,
+				BB0001000000000000000019 ,
+				BB0001000000000000000020 ,
+				BB0001000000000000000021 ,
+				BB0001000000000000000022 ,
+				BB0001000000000000000023 ,
+				BB0001000000000000000024 ,
+				BB0001000000000000000025 ,
+				BB0001000000000000000042 ,
+				BB0001000000000000000072 ,
 			);
 			path = Components;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000009 /* Contacts */ = {
+		FF0001000000000000000010  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000026 /* ContactFormView.swift */,
-				BB0001000000000000000027 /* ContactListView.swift */,
-			);
-			path = Contacts;
-			sourceTree = "<group>";
-		};
-		FF0001000000000000000010 /* Emergency */ = {
-			isa = PBXGroup;
-			children = (
-				BB0001000000000000000028 /* CategoryView.swift */,
-				BB0001000000000000000029 /* GuideDetailView.swift */,
-				BB0001000000000000000030 /* GuideListView.swift */,
+				BB0001000000000000000028 ,
+				BB0001000000000000000029 ,
+				BB0001000000000000000030 ,
 			);
 			path = Emergency;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000011 /* Favorites */ = {
+		FF0001000000000000000011  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000031 /* RegionalAlertBanner.swift */,
+				BB0001000000000000000031 ,
 			);
 			path = Components;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000012 /* Home */ = {
+		FF0001000000000000000012  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000032 /* HomeView.swift */,
+				BB0001000000000000000032 ,
 			);
 			path = Home;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000013 /* Search */ = {
+		FF0001000000000000000014  = {
 			isa = PBXGroup;
 			children = (
-				BB0001000000000000000033 /* SearchView.swift */,
-			);
-			path = Search;
-			sourceTree = "<group>";
-		};
-		FF0001000000000000000014 /* Tips */ = {
-			isa = PBXGroup;
-			children = (
-				BB0001000000000000000034 /* SafetyTipsView.swift */,
+				BB0001000000000000000034 ,
 			);
 			path = Tips;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000099 /* Products */ = {
+		FF0001000000000000000099  = {
 			isa = PBXGroup;
 			children = (
-				DD0001000000000000000001 /* EmergencyReady.app */,
+				DD0001000000000000000001 ,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		FF0001000000000000000100 /* root */ = {
+		FF0001000000000000000100  = {
 			isa = PBXGroup;
 			children = (
-				FF0001000000000000000001 /* EmergencyReady */,
-				FF0001000000000000000099 /* Products */,
+				FF0001000000000000000001 ,
+				FF0001000000000000000099 ,
 			);
 			sourceTree = "<group>";
 		};
-/* End PBXGroup section */
 
-/* Begin PBXNativeTarget section */
-		TT0001000000000000000001 /* EmergencyReady */ = {
+
+
+		TT0001000000000000000001  = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = XC0001000000000000000002 /* Build configuration list for PBXNativeTarget "EmergencyReady" */;
+			buildConfigurationList = XC0001000000000000000002 ;
 			buildPhases = (
-				EE0001000000000000000001 /* Frameworks */,
-				EE0001000000000000000002 /* Sources */,
-				EE0001000000000000000003 /* Resources */,
+				EE0001000000000000000001 ,
+				EE0001000000000000000002 ,
+				EE0001000000000000000003 ,
 			);
 			buildRules = (
 			);
@@ -311,17 +280,17 @@
 			);
 			name = EmergencyReady;
 			packageProductDependencies = (
-				CC0001000000000000000001 /* FirebaseAuth */,
-				CC0001000000000000000002 /* FirebaseFirestore */,
+				CC0001000000000000000001 ,
+				CC0001000000000000000002 ,
 			);
 			productName = EmergencyReady;
-			productReference = DD0001000000000000000001 /* EmergencyReady.app */;
+			productReference = DD0001000000000000000001 ;
 			productType = "com.apple.product-type.application";
 		};
-/* End PBXNativeTarget section */
 
-/* Begin PBXProject section */
-		PP0001000000000000000001 /* Project object */ = {
+
+
+		PP0001000000000000000001  = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
@@ -333,7 +302,7 @@
 					};
 				};
 			};
-			buildConfigurationList = XC0001000000000000000001 /* Build configuration list for PBXProject "EmergencyReady" */;
+			buildConfigurationList = XC0001000000000000000001 ;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -341,86 +310,81 @@
 				en,
 				Base,
 			);
-			mainGroup = FF0001000000000000000100 /* root */;
+			mainGroup = FF0001000000000000000100 ;
 			packageReferences = (
-				PP0001000000000000000002 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				PP0001000000000000000002 ,
 			);
-			productRefGroup = FF0001000000000000000099 /* Products */;
+			productRefGroup = FF0001000000000000000099 ;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				TT0001000000000000000001 /* EmergencyReady */,
+				TT0001000000000000000001 ,
 			);
 		};
-/* End PBXProject section */
 
-/* Begin PBXResourcesBuildPhase section */
-		EE0001000000000000000003 /* Resources */ = {
+
+
+		EE0001000000000000000003  = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA0001000000000000000035 /* EmergencyData.json in Resources */,
-				AA0001000000000000000036 /* Assets.xcassets in Resources */,
-				AA0001000000000000000037 /* GoogleService-Info.plist in Resources */,
+				AA0001000000000000000035 ,
+				AA0001000000000000000036 ,
+				AA0001000000000000000037 ,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-/* End PBXResourcesBuildPhase section */
 
-/* Begin PBXSourcesBuildPhase section */
-		EE0001000000000000000002 /* Sources */ = {
+
+
+		EE0001000000000000000002  = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA0001000000000000000001 /* EmergencyReadyApp.swift in Sources */,
-				AA0001000000000000000002 /* Theme.swift in Sources */,
-				AA0001000000000000000050 /* DisasterAlert.swift in Sources */,
-				AA0001000000000000000003 /* ChecklistItem.swift in Sources */,
-				AA0001000000000000000004 /* EmergencyCategory.swift in Sources */,
-				AA0001000000000000000005 /* EmergencyContact.swift in Sources */,
-				AA0001000000000000000006 /* EmergencyData.swift in Sources */,
-				AA0001000000000000000007 /* EmergencyGuide.swift in Sources */,
-				AA0001000000000000000008 /* SafetyTip.swift in Sources */,
-				AA0001000000000000000009 /* EmergencyDataService.swift in Sources */,
-				AA0001000000000000000010 /* FirebaseAuthService.swift in Sources */,
-				AA0001000000000000000011 /* FirestoreService.swift in Sources */,
-				AA0001000000000000000012 /* Validation.swift in Sources */,
-				AA0001000000000000000013 /* MainTabView.swift in Sources */,
-				AA0001000000000000000014 /* RootView.swift in Sources */,
-				AA0001000000000000000015 /* SplashView.swift in Sources */,
-				AA0001000000000000000060 /* ProfileView.swift in Sources */,
-				AA0001000000000000000016 /* LoginView.swift in Sources */,
-				AA0001000000000000000017 /* RegisterView.swift in Sources */,
-				AA0001000000000000000018 /* ChecklistView.swift in Sources */,
-				AA0001000000000000000019 /* CategoryCard.swift in Sources */,
-				AA0001000000000000000020 /* SOSButton.swift in Sources */,
-				AA0001000000000000000021 /* FormFields.swift in Sources */,
-				AA0001000000000000000022 /* GuideCard.swift in Sources */,
-				AA0001000000000000000023 /* IconBadge.swift in Sources */,
-				AA0001000000000000000024 /* StateViews.swift in Sources */,
-				AA0001000000000000000025 /* TipCard.swift in Sources */,
-				AA0001000000000000000026 /* ContactFormView.swift in Sources */,
-				AA0001000000000000000027 /* ContactListView.swift in Sources */,
-				AA0001000000000000000028 /* CategoryView.swift in Sources */,
-				AA0001000000000000000029 /* GuideDetailView.swift in Sources */,
-				AA0001000000000000000030 /* GuideListView.swift in Sources */,
-				AA0001000000000000000031 /* RegionalAlertBanner.swift in Sources */,
-				AA0001000000000000000032 /* HomeView.swift in Sources */,
-				AA0001000000000000000033 /* SearchView.swift in Sources */,
-				AA0001000000000000000034 /* SafetyTipsView.swift in Sources */,
-				AA0001000000000000000040 /* ChecklistService.swift in Sources */,
-				AA0001000000000000000041 /* DisasterAlertService.swift in Sources */,
-				AA0001000000000000000042 /* AdminDashboardView.swift in Sources */,
-				AA0001000000000000000070 /* MeshSOSBeacon.swift in Sources */,
-				AA0001000000000000000071 /* MeshSOSService.swift in Sources */,
-				AA0001000000000000000072 /* MeshSOSView.swift in Sources */,
+				AA0001000000000000000001 ,
+				AA0001000000000000000002 ,
+				AA0001000000000000000050 ,
+				AA0001000000000000000003 ,
+				AA0001000000000000000004 ,
+				AA0001000000000000000006 ,
+				AA0001000000000000000007 ,
+				AA0001000000000000000008 ,
+				AA0001000000000000000009 ,
+				AA0001000000000000000010 ,
+				AA0001000000000000000012 ,
+				AA0001000000000000000013 ,
+				AA0001000000000000000014 ,
+				AA0001000000000000000015 ,
+				AA0001000000000000000060 ,
+				AA0001000000000000000016 ,
+				AA0001000000000000000017 ,
+				AA0001000000000000000018 ,
+				AA0001000000000000000019 ,
+				AA0001000000000000000020 ,
+				AA0001000000000000000021 ,
+				AA0001000000000000000022 ,
+				AA0001000000000000000023 ,
+				AA0001000000000000000024 ,
+				AA0001000000000000000025 ,
+				AA0001000000000000000028 ,
+				AA0001000000000000000029 ,
+				AA0001000000000000000030 ,
+				AA0001000000000000000031 ,
+				AA0001000000000000000032 ,
+				AA0001000000000000000034 ,
+				AA0001000000000000000040 ,
+				AA0001000000000000000041 ,
+				AA0001000000000000000042 ,
+				AA0001000000000000000070 ,
+				AA0001000000000000000071 ,
+				AA0001000000000000000072 ,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-/* End PBXSourcesBuildPhase section */
 
-/* Begin XCBuildConfiguration section */
-		XC0001000000000000000003 /* Debug */ = {
+
+
+		XC0001000000000000000003  = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -482,7 +446,7 @@
 			};
 			name = Debug;
 		};
-		XC0001000000000000000004 /* Release */ = {
+		XC0001000000000000000004  = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -536,12 +500,13 @@
 			};
 			name = Release;
 		};
-		XC0001000000000000000005 /* Debug */ = {
+		XC0001000000000000000005  = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = EmergencyReady/EmergencyReady.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = EmergencyReady/EmergencyReadySimulator.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
@@ -568,12 +533,13 @@
 			};
 			name = Debug;
 		};
-		XC0001000000000000000006 /* Release */ = {
+		XC0001000000000000000006  = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = EmergencyReady/EmergencyReady.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = EmergencyReady/EmergencyReadySimulator.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
@@ -600,31 +566,31 @@
 			};
 			name = Release;
 		};
-/* End XCBuildConfiguration section */
 
-/* Begin XCConfigurationList section */
-		XC0001000000000000000001 /* Build configuration list for PBXProject "EmergencyReady" */ = {
+
+
+		XC0001000000000000000001  = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				XC0001000000000000000003 /* Debug */,
-				XC0001000000000000000004 /* Release */,
+				XC0001000000000000000003 ,
+				XC0001000000000000000004 ,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		XC0001000000000000000002 /* Build configuration list for PBXNativeTarget "EmergencyReady" */ = {
+		XC0001000000000000000002  = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				XC0001000000000000000005 /* Debug */,
-				XC0001000000000000000006 /* Release */,
+				XC0001000000000000000005 ,
+				XC0001000000000000000006 ,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-/* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		PP0001000000000000000002 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+
+
+		PP0001000000000000000002  = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
 			requirement = {
@@ -632,23 +598,23 @@
 				minimumVersion = 11.0.0;
 			};
 		};
-/* End XCRemoteSwiftPackageReference section */
 
-/* Begin XCSwiftPackageProductDependency section */
-		CC0001000000000000000001 /* FirebaseAuth */ = {
+
+
+		CC0001000000000000000001  = {
 			isa = XCSwiftPackageProductDependency;
-			package = PP0001000000000000000002 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = PP0001000000000000000002 ;
 			productName = FirebaseAuth;
 		};
-		CC0001000000000000000002 /* FirebaseFirestore */ = {
+		CC0001000000000000000002  = {
 			isa = XCSwiftPackageProductDependency;
-			package = PP0001000000000000000002 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = PP0001000000000000000002 ;
 			productName = FirebaseFirestore;
 		};
-/* End XCSwiftPackageProductDependency section */
+
 
 	};
-	rootObject = PP0001000000000000000001 /* Project object */;
+	rootObject = PP0001000000000000000001 ;
 }
 
 

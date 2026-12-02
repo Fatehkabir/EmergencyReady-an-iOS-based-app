@@ -2,8 +2,8 @@ import Foundation
 import SwiftUI
 import Combine
 
-// Manages the Preparedness Checklist locally in UserDefaults so it is 100% functional offline.
-// Supports overall and per-disaster preparation percentages.
+
+
 class ChecklistService: ObservableObject {
     @Published var items: [ChecklistItem] = []
 
@@ -23,7 +23,7 @@ class ChecklistService: ObservableObject {
                 self.items = []
             }
         } else {
-            // First run: Seed default emergency survival kit & disaster-specific items
+
             self.items = ChecklistItem.defaultItems
             UserDefaults.standard.set(true, forKey: hasInitializedKey)
             saveItems()
@@ -76,7 +76,7 @@ class ChecklistService: ObservableObject {
         saveItems()
     }
 
-    // MARK: - Overall Progress
+
     var completedCount: Int {
         items.filter { $0.isCompleted }.count
     }
@@ -85,7 +85,7 @@ class ChecklistService: ObservableObject {
         items.isEmpty ? 0 : Double(completedCount) / Double(items.count)
     }
 
-    // MARK: - Per-Disaster Preparation Metrics
+
     func items(forCategory categoryId: String) -> [ChecklistItem] {
         if categoryId.lowercased() == "all" {
             return items

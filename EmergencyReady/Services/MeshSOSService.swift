@@ -3,10 +3,10 @@ import MultipeerConnectivity
 import FirebaseFirestore
 import Combine
 
-/// Service that advertises and scans for SOS beacons over direct Wi-Fi / Bluetooth mesh
-/// **and** syncs beacons across users via persistent local registry & Firestore.
+
+
 class MeshSOSService: NSObject, ObservableObject {
-    // Unique Bonjour service type: max 15 chars, lowercase ASCII and hyphens only
+
     private let serviceType = "er-mesh-sos"
 
     private let myPeerID: MCPeerID
@@ -20,13 +20,13 @@ class MeshSOSService: NSObject, ObservableObject {
     @Published var myActiveBeacon: MeshSOSBeacon?
     @Published var connectedPeersCount: Int = 0
 
-    // Firestore listener for cloud-synced beacons
+
     private var db: Firestore { Firestore.firestore() }
     private var firestoreListener: ListenerRegistration?
     private var currentUserId: String?
     private var currentUserName: String?
 
-    // Local persistent storage key for shared beacons on device
+
     private let sharedBeaconsKey = "EmergencyReady_Shared_Mesh_Beacons_V2"
 
     override init() {
@@ -34,7 +34,7 @@ class MeshSOSService: NSObject, ObservableObject {
         super.init()
     }
 
-    // Helper to determine if a beacon belongs to the current user
+
     func isMyBeacon(_ beacon: MeshSOSBeacon) -> Bool {
         if let uid = currentUserId, !uid.isEmpty, beacon.senderUserId == uid {
             return true
@@ -46,14 +46,14 @@ class MeshSOSService: NSObject, ObservableObject {
         return false
     }
 
-    // MARK: - Load & Sync State For User
+
     func loadState(userId: String?, userName: String?) {
         self.currentUserId = userId
         self.currentUserName = userName
 
         let allActive = loadPersistedBeacons()
 
-        // 1. Check if the current user already has an active broadcast
+
         if let own = allActive.first(where: { isMyBeacon($0) }) {
             self.myActiveBeacon = own
             self.isAdvertising = true
@@ -62,12 +62,12 @@ class MeshSOSService: NSObject, ObservableObject {
             self.isAdvertising = false
         }
 
-        // 2. Load detected beacons from OTHER users
+
         let others = allActive.filter { !isMyBeacon($0) }
         self.detectedBeacons = others.sorted(by: { $0.timestamp > $1.timestamp })
     }
 
-    // MARK: - Broadcast My SOS Beacon
+
     func startBroadcasting(senderName: String, status: String, note: String, userId: String?) {
         let cleanName = senderName.trimmingCharacters(in: .whitespaces).isEmpty ? "User" : senderName.trimmingCharacters(in: .whitespaces)
         self.currentUserId = userId
@@ -84,14 +84,14 @@ class MeshSOSService: NSObject, ObservableObject {
         self.myActiveBeacon = beacon
         self.isAdvertising = true
 
-        // 1. Save to local shared persistent storage (so other users on this device see it)
+
         var all = loadPersistedBeacons()
-        // Remove any old beacon from this same user
+
         all.removeAll { isMyBeacon($0) }
         all.append(beacon)
         savePersistedBeacons(all)
 
-        // 2. Setup Multipeer session & advertiser
+
         if session == nil {
             session = MCSession(peer: myPeerID, securityIdentity: nil, encryptionPreference: .none)
             session?.delegate = self
@@ -112,19 +112,19 @@ class MeshSOSService: NSObject, ObservableObject {
 
         broadcastBeaconPayload(beacon)
 
-        // 3. Publish to Firestore
+
         publishBeaconToFirestore(beacon)
     }
 
     func stopBroadcasting() {
         guard let beacon = myActiveBeacon else { return }
 
-        // Remove from local shared store
+
         var all = loadPersistedBeacons()
         all.removeAll { $0.id == beacon.id || isMyBeacon($0) }
         savePersistedBeacons(all)
 
-        // Remove from Firestore
+
         removeBeaconFromFirestore(beacon.id)
 
         advertiser?.stopAdvertisingPeer()
@@ -133,12 +133,12 @@ class MeshSOSService: NSObject, ObservableObject {
         myActiveBeacon = nil
     }
 
-    // MARK: - Scan for Nearby Beacons
+
     func startScanning(currentUserId: String?, currentUserName: String?) {
         self.currentUserId = currentUserId
         self.currentUserName = currentUserName
 
-        // Immediately populate from local shared registry
+
         loadState(userId: currentUserId, userName: currentUserName)
 
         if session == nil {
@@ -152,7 +152,7 @@ class MeshSOSService: NSObject, ObservableObject {
         browser?.startBrowsingForPeers()
         isScanning = true
 
-        // Start listening to Firestore beacons
+
         startFirestoreListener()
     }
 
@@ -167,8 +167,8 @@ class MeshSOSService: NSObject, ObservableObject {
         detectedBeacons.removeAll()
     }
 
-    /// Resets runtime state for the current session on logout / switch,
-    /// but keeps other users' broadcasts alive in the shared registry.
+
+
     func reset() {
         advertiser?.stopAdvertisingPeer()
         advertiser = nil
@@ -186,7 +186,7 @@ class MeshSOSService: NSObject, ObservableObject {
         stopFirestoreListener()
     }
 
-    // MARK: - Local Persistence Helpers
+
     private func loadPersistedBeacons() -> [MeshSOSBeacon] {
         guard let data = UserDefaults.standard.data(forKey: sharedBeaconsKey),
               let list = try? JSONDecoder().decode([MeshSOSBeacon].self, from: data) else {
@@ -211,7 +211,7 @@ class MeshSOSService: NSObject, ObservableObject {
         }
     }
 
-    // MARK: - Firestore Cloud Sync
+
 
     private func publishBeaconToFirestore(_ beacon: MeshSOSBeacon) {
         let data: [String: Any] = [
@@ -272,7 +272,7 @@ class MeshSOSService: NSObject, ObservableObject {
                         cloudBeacons.append(beacon)
                     }
 
-                    // Merge cloud beacons into local shared beacons
+
                     var all = self.loadPersistedBeacons()
                     for cb in cloudBeacons {
                         if let idx = all.firstIndex(where: { $0.id == cb.id }) {
@@ -283,7 +283,7 @@ class MeshSOSService: NSObject, ObservableObject {
                     }
                     self.savePersistedBeacons(all)
 
-                    // Update detected beacons for UI (excluding own beacons)
+
                     let others = all.filter { !self.isMyBeacon($0) }
                     self.detectedBeacons = others.sorted(by: { $0.timestamp > $1.timestamp })
                 }
@@ -296,7 +296,7 @@ class MeshSOSService: NSObject, ObservableObject {
     }
 }
 
-// MARK: - MCNearbyServiceAdvertiserDelegate
+
 extension MeshSOSService: MCNearbyServiceAdvertiserDelegate {
     func advertiser(_ advertiser: MCNearbyServiceAdvertiser, didReceiveInvitationFromPeer peerID: MCPeerID, withContext context: Data?, invitationHandler: @escaping (Bool, MCSession?) -> Void) {
         invitationHandler(true, self.session)
@@ -310,7 +310,7 @@ extension MeshSOSService: MCNearbyServiceAdvertiserDelegate {
     }
 }
 
-// MARK: - MCNearbyServiceBrowserDelegate
+
 extension MeshSOSService: MCNearbyServiceBrowserDelegate {
     func browser(_ browser: MCNearbyServiceBrowser, foundPeer peerID: MCPeerID, withDiscoveryInfo info: [String : String]?) {
         DispatchQueue.main.async {
@@ -354,7 +354,7 @@ extension MeshSOSService: MCNearbyServiceBrowserDelegate {
     }
 }
 
-// MARK: - MCSessionDelegate
+
 extension MeshSOSService: MCSessionDelegate {
     func session(_ session: MCSession, peer peerID: MCPeerID, didChange state: MCSessionState) {
         DispatchQueue.main.async {

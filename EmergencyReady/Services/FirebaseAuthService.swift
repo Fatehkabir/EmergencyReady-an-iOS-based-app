@@ -21,7 +21,7 @@ class FirebaseAuthService: ObservableObject {
         try? Auth.auth().useUserAccessGroup(nil)
         #endif
 
-        // Load cached preferences for instant offline access
+
         self.username = UserDefaults.standard.string(forKey: "user_username") ?? ""
         self.emergencyNumber = UserDefaults.standard.string(forKey: "user_emergency_number") ?? "999"
         self.profileImageBase64 = UserDefaults.standard.string(forKey: "user_profile_image") ?? ""
@@ -30,7 +30,7 @@ class FirebaseAuthService: ObservableObject {
             DispatchQueue.main.async {
                 guard let self else { return }
 
-                // Ignore a delayed listener callback for a user who has already signed out.
+
                 guard let user, Auth.auth().currentUser?.uid == user.uid else {
                     self.currentUser = nil
                     return
@@ -62,13 +62,13 @@ class FirebaseAuthService: ObservableObject {
         return "User"
     }
 
-    // MARK: - Admin Role Check (Single designated administrator)
+
     var isAdmin: Bool {
         let email = userEmail.lowercased().trimmingCharacters(in: .whitespaces)
         return email == "admin@emergencyready.app" || email == "admin@ready.com" || email == "admin@admin.com"
     }
 
-    // MARK: - Auth Actions
+
 
     func register(email: String, password: String, username: String, emergencyNumber: String) {
         isWorking = true
@@ -121,7 +121,7 @@ class FirebaseAuthService: ObservableObject {
         }
     }
 
-    // MARK: - Update Profile (Username & Profile Photo)
+
 
     func updateProfile(newUsername: String, photoBase64: String?, completion: @escaping (Bool) -> Void) {
         guard let uid = userId else {
@@ -160,7 +160,7 @@ class FirebaseAuthService: ObservableObject {
         }
     }
 
-    // MARK: - Change Password
+
 
     func changePassword(newPassword: String, completion: @escaping (Bool) -> Void) {
         guard let user = currentUser else {
@@ -186,7 +186,7 @@ class FirebaseAuthService: ObservableObject {
         }
     }
 
-    // MARK: - Settings
+
 
     func updateEmergencyNumber(_ number: String) {
         self.emergencyNumber = number

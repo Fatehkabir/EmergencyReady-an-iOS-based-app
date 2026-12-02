@@ -5,7 +5,7 @@ struct DisasterAlert: Codable, Identifiable, Equatable {
     var title: String
     var description: String
     var categoryId: String
-    var severity: String       // "Minor", "Moderate", "Severe", "Extreme"
+    var severity: String
     var isActive: Bool
     var createdAt: Date
     var expiresAt: Date

@@ -1,11 +1,11 @@
 import Foundation
 
-/// Represents a peer-to-peer SOS emergency beacon broadcast by a nearby device
+
 struct MeshSOSBeacon: Identifiable, Codable, Equatable {
     let id: String
     let senderName: String
-    let senderUserId: String   // Firebase UID of the sender (used to filter own beacons)
-    let emergencyStatus: String // e.g. "Trapped / Need Help", "Medical Emergency", "Safe but Stranded", "Need Drinking Water"
+    let senderUserId: String
+    let emergencyStatus: String
     let note: String
     let timestamp: Date
 

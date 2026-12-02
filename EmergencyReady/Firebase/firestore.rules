@@ -1,0 +1,60 @@
+rules_version = '2';
+
+// Paste this into: Firebase Console -> Firestore Database -> Rules -> Publish
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // True only when the person is logged in AND is the owner of this users/{userId} path.
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email in [
+          'admin@emergencyready.app',
+          'admin@ready.com',
+          'admin@admin.com'
+        ];
+    }
+
+    match /users/{userId} {
+
+      // Users can read their own profile; admins can read the directory.
+      allow read: if isOwner(userId) || isAdmin();
+      allow write: if isOwner(userId);
+
+      match /favorites/{guideId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && request.resource.data.guideId is string;
+      }
+
+      match /checklistItems/{itemId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && request.resource.data.title is string
+          && request.resource.data.title.size() > 0
+          && request.resource.data.title.size() <= 100
+          && request.resource.data.isCompleted is bool;
+      }
+    }
+
+    // Mesh SOS emergency beacons accessible to all users for disaster discovery
+    match /mesh_beacons/{beaconId} {
+      allow read, write: if true;
+    }
+
+    // Dynamic disaster categories managed by Admin
+    match /disaster_categories/{categoryId} {
+      allow read, write: if true;
+    }
+
+    // Regional disaster broadcast alerts
+    match /disaster_alerts/{alertId} {
+      allow read, write: if true;
+    }
+
+    // Everything else is denied automatically.
+  }
+}

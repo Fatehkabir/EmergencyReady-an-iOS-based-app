@@ -2,8 +2,8 @@ import Foundation
 import SwiftUI
 import FirebaseFirestore
 
-// Loads EmergencyData.json from the app bundle, merges custom Admin categories & guides,
-// and syncs with Firestore disaster_categories for cloud updates.
+
+
 class EmergencyDataService: ObservableObject {
     @Published var categories: [EmergencyCategory] = []
     @Published var guides: [EmergencyGuide] = []
@@ -38,13 +38,13 @@ class EmergencyDataService: ObservableObject {
         }
     }
 
-    // Reads and decodes the JSON file, merges with local customizations and starts Firestore sync.
+
     func loadData() {
         if !categories.isEmpty { return }
         isLoading = true
         errorMessage = nil
 
-        // 1. Find the file inside the app bundle.
+
         guard let url = Bundle.main.url(forResource: "EmergencyData", withExtension: "json") else {
             errorMessage = "EmergencyData.json was not found in the app bundle."
             isLoading = false
@@ -58,11 +58,11 @@ class EmergencyDataService: ObservableObject {
             var baseTips = decoded.tips
             self.guides = decoded.guides
 
-            // Filter out locally deleted categories
+
             let deletedCats = self.deletedCategoryIds
             baseCategories.removeAll { deletedCats.contains($0.id) }
 
-            // 2. Merge locally stored custom / modified categories
+
             if let customData = UserDefaults.standard.data(forKey: customCategoriesKey),
                let customList = try? JSONDecoder().decode([EmergencyCategory].self, from: customData) {
                 for item in customList {
@@ -76,7 +76,7 @@ class EmergencyDataService: ObservableObject {
                 }
             }
 
-            // Filter out deleted tips and merge custom tips
+
             let deletedTips = self.deletedTipIds
             baseTips.removeAll { deletedTips.contains($0.id) }
             if let customTipsData = UserDefaults.standard.data(forKey: customTipsKey),
@@ -99,11 +99,11 @@ class EmergencyDataService: ObservableObject {
         }
         isLoading = false
 
-        // 3. Start cloud sync
+
         startFirestoreSync()
     }
 
-    // MARK: - Admin Category Operations (CRUD)
+
 
     func addCategory(_ category: EmergencyCategory) {
         var deleted = deletedCategoryIds
@@ -133,7 +133,7 @@ class EmergencyDataService: ObservableObject {
         deletedCategoryIds = deleted
 
         categories.removeAll { $0.id == id }
-        // Also remove guides associated with this category
+
         guides.removeAll { $0.categoryId == id }
         tips.removeAll { $0.categoryId == id }
         saveCustomCategories()
@@ -153,7 +153,7 @@ class EmergencyDataService: ObservableObject {
         }
     }
 
-    // MARK: - Firestore Sync
+
     private func publishCategoryToFirestore(_ category: EmergencyCategory) {
         let docData: [String: Any] = [
             "id": category.id,
@@ -201,7 +201,7 @@ class EmergencyDataService: ObservableObject {
                         colorHex: colorHex
                     )
 
-                    // Skip if user locally deleted this category
+
                     if self.deletedCategoryIds.contains(cat.id) {
                         continue
                     }
@@ -217,7 +217,7 @@ class EmergencyDataService: ObservableObject {
         }
     }
 
-    // MARK: - Helper lookups used by several screens
+
 
     func category(withId id: String) -> EmergencyCategory? {
         categories.first { $0.id == id }
@@ -227,7 +227,7 @@ class EmergencyDataService: ObservableObject {
         guides.first { $0.id == id }
     }
 
-    // Accent colour of a category (used by guide and tip cards).
+
     func color(forCategory categoryId: String) -> Color {
         if let category = category(withId: categoryId) {
             return Color(hex: category.colorHex)
@@ -243,7 +243,7 @@ class EmergencyDataService: ObservableObject {
         tips.filter { $0.categoryId == categoryId }
     }
 
-    // MARK: - Admin Features (Add / Update / Delete Guides & Tips)
+
 
     func addGuide(_ guide: EmergencyGuide) {
         guides.append(guide)

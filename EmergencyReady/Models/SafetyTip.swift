@@ -1,9 +1,9 @@
 import Foundation
 
-// A short safety tip shown on the Home screen and in the Safety Tips screen.
+
 struct SafetyTip: Codable, Identifiable {
     let id: String
-    let categoryId: String   // lets us group / filter tips by category
+    let categoryId: String
     let text: String
-    let iconName: String     // SF Symbol name
+    let iconName: String
 }

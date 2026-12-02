@@ -3,7 +3,7 @@ import SwiftUI
 import FirebaseFirestore
 import Combine
 
-// Real-time synchronization of disaster alerts from Firestore with local caching and offline fallback.
+
 class DisasterAlertService: ObservableObject {
     @Published var alerts: [DisasterAlert] = []
     @Published var lastSyncTime: Date? = nil
@@ -62,7 +62,7 @@ class DisasterAlertService: ObservableObject {
                         createdBy: createdBy
                     )
 
-                    // Only keep non-expired alerts
+
                     if !alert.isExpired {
                         loadedAlerts.append(alert)
                     }
@@ -83,7 +83,7 @@ class DisasterAlertService: ObservableObject {
         isListening = false
     }
 
-    // MARK: - Admin Management Operations (Create / Edit / Toggle / Delete)
+
 
     func createAlert(_ alert: DisasterAlert, completion: ((Error?) -> Void)? = nil) {
         var current = self.alerts
@@ -105,7 +105,7 @@ class DisasterAlertService: ObservableObject {
 
         db.collection("disaster_alerts").document(alert.id).setData(data, merge: true) { [weak self] error in
             if error != nil {
-                // If firestore rules block direct root writes, also try saving to public mesh_beacons as backup
+
                 let meshAlertData: [String: Any] = [
                     "id": "announcement_\(alert.id)",
                     "senderName": "OFFICIAL ADMIN ANNOUNCEMENT",
@@ -161,7 +161,7 @@ class DisasterAlertService: ObservableObject {
         }
     }
 
-    // MARK: - Local Offline Cache
+
 
     private func saveToCache(_ items: [DisasterAlert]) {
         if let encoded = try? JSONEncoder().encode(items) {
